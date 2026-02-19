@@ -2,7 +2,7 @@ export default function EnPrivacyPage() {
   return (
     <>
       <section className="hero">
-        <h1 classNamehero-title">Privacy and information handling</h1>
+        <h1 className="hero-title">Privacy and information handling</h1>
         <p className="hero-lead">
           This is example text only. Please update it to reflect how you
           actually handle information and any legal requirements that apply to
